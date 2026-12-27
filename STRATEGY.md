@@ -12,3 +12,5 @@ Clean, short, and readable at a glance from the kitchen door.
 Deterministic: `main.ts` validates the 160-character limit and
 single-line shape, then writes the fixed entry to
 `(MAKEFUN_OUTPUT_DIR ?? "/output")/entry.txt`.
+
+Validated locally before submission.
